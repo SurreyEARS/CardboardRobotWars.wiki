@@ -4,6 +4,8 @@
 ## DAY 1
 #### 10am - Teams Arrive
     15 minutes introduction, health and safety talk, and soldering tutorial.
+#### 10:30 - Design Time
+    Teams meet their mentors and start planning how to design the best possible robot. Mentors are there to answer any technical questions or questions about the competition rules.
 #### 11-12:30 - Build Time 1
     Teams design and start building robots.
 #### 12:30-1:00 Lunch!!!
