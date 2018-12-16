@@ -1,5 +1,5 @@
 # December 2018 Outreach Event
-5 Teams of 6.
+5 Teams of 6 from 3 schools battle it out to decide who will be the 2018 EARS Cardboard Robot Wars Champion!
 
 ## DAY 1
 #### 10am - Teams Arrive
