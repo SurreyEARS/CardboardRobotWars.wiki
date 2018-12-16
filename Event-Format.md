@@ -16,7 +16,7 @@
 
 ## DAY 2
 #### 10am Teams Arrive
-    Quick update and testing time begins
+    Quick updates and testing time begins
 #### 12-1:45 Lunch!!!
     🍔🍕🍱🍪🍦🍩🍎🍓🍛
 #### 1:45-2:15 Competition Time
