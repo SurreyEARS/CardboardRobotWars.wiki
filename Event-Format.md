@@ -1,4 +1,24 @@
 # December 2018 Outreach Event
+5 Teams of 6.
+
 ## DAY 1
+#### 10am - Teams Arrive
+    15 minutes introduction, health and safety talk, and soldering tutorial.
+#### 11-12:30 - Build Time 1
+    Teams design and start building robots.
+#### 12:30-1:00 Lunch!!!
+    🍔🍕🍱🍪🍦🍩🍎🍓🍛
+#### 1pm-2:25 - Build Time 2
+    Finalising designs and finishing building.
+#### 2:25-2:30 - Tidy Up time
+    Make sure that benches are organised and neat.
+#### 2:30 Wrap up and home time
 
 ## DAY 2
+#### 10am Teams Arrive
+    Quick update and testing time begins
+#### 12-1:45 Lunch!!!
+    🍔🍕🍱🍪🍦🍩🍎🍓🍛
+#### 1:45-2:15 Competition Time
+    Robots battle it out in the competition arena
+#### 2:15-2:30 Awards and Wrap up
