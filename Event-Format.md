@@ -20,8 +20,8 @@
 ## DAY 2
 #### 10am Teams Arrive
     Quick updates and testing time begins
-#### 12-1:45 Lunch!!!
+#### 12-12:45 Lunch!!!
     🍔🍕🍱🍪🍦🍩🍎🍓🍛
-#### 1:45-2:15 Competition Time
+#### 12:45-2:15 Competition Time
     Robots battle it out in the competition arena
 #### 2:15-2:30 Awards and Wrap up
