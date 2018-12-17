@@ -1,7 +1,6 @@
 ## Construction
 1. Size and Weight
    * Robots must fit into a 15cm x 15cm x 15cm cube and may weigh no more than 666 grams.
-      * The mass of the provided battery pack is not included in this mass limit.
 2. Chassis
    * The chassis of the robot must be primarily constructed with cardboard.
    * No two active components may be connected by anything other than cardboard.
