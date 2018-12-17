@@ -18,7 +18,7 @@
 
 ## Weapons
 1. Safety
-   * All weapons musts be mechanically "safed" when outside the arena. Sharp edges must be protected with clearly visible cover, spinning weapons must be physically prevented from rotating.
+   * All sharp edges on robots must be protected with clearly visible cover
 2. Disallowed Weapons
    * Flame weapons
    * Intentional explosive devices
