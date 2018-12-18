@@ -43,3 +43,6 @@
    * Each fight will be limited to 3 minutes.
 3. Forfeiture
    * At any time during a fight, a competitor may call out "STOP STOP STOP" to forfeit. The fight will immediately end, and a win will be awarded to their opponent.
+
+## Rule Breaches
+Any breaches of the above rules by a team will result in a stationary period of 15 seconds being introduced at the start of their run. This stationary period will apply in all rounds except the final.
