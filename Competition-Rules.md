@@ -7,7 +7,7 @@
       * Active components include, but are not limited to, motors, servos, actuators, springs, or any device capable of providing torque or motion.
 3. Materials
    * Any form of cardboard may be used for construction
-      * Cardboard is defined as a material made from cellulose fiber
+      * Cardboard is defined as a material made from cellulose fiber pulp
    * A maximum of 50cm of tape may be used structurally in the robot's construction.
       * Additional tape may be used for decorative purposes.
 4. Adhesive
