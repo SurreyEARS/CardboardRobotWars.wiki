@@ -32,13 +32,13 @@ The competition will be formed of group stage matches and a finals match.
 Each group stage win will be worth 3 points with a draw being worth 1 point. The best team from each group will progress to the finals match
 
 ### Group A
-Formed of Team A, Team B, Team C
-#### Match 1A: `Team A vs Team B`
-#### Match 2A: `Team B vs Team C`
-#### Match 3A: `Team C vs Team A`
+Formed of Blue Attack, The Brick, Dissapointment
+#### Match 1A: `Blue Attack vs The Brick`
+#### Match 2A: `Blue Attack vs Dissapointment`
+#### Match 3A: `The Brick vs Dissapointment`
 ### Group B
-Formed of Team D, Team E, Team F
-#### Match 1B: `Team D vs Team E`
-#### Match 2B: `Team F vs Team D`
-#### Match 3B: `Team E vs Team F`
+Formed of Windows 7, USSR, De Stafford
+#### Match 1B: `Windows 7 vs USSR`
+#### Match 2B: `Windows 7 vs De Stafford`
+#### Match 3B: `USSR vs De Stafford`
 
