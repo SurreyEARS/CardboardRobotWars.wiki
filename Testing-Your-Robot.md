@@ -4,3 +4,4 @@
 3. ssh into the ip address using one of the test computers near the arena
    * The ip address is found on the label on the rear of your Raspberry Pi.
    * Run `pythontoggelfighter.py`
+4. You can control the motor using the keyboard `aswd` keys
